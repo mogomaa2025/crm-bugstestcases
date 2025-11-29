@@ -1,0 +1,21 @@
+# Complete Test Cases for Asset Management System
+
+## Overview
+Complete test case documentation for Asset Management System by filling in detailed information for each test case title in testcases.csv.
+
+## Checklist
+
+### Setup and Exploration
+- [ ] Read testcases.csv to understand test case titles
+- [ ] Verify application access and login functionality
+- [ ] Explore the Asset Management System features
+
+### Test Case Documentation
+- [ ] Complete test case details (Preconditions, Test Steps, Expected Results, Test Data, Priority)
+- [ ] Execute each test case to verify accuracy
+- [ ] Document any bugs found in bugreport.csv
+
+### Verification
+- [ ] Review all completed test cases
+- [ ] Ensure bug reports are comprehensive
+- [ ] Validate test data and priority assignments
